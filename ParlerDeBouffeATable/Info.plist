@@ -9,5 +9,13 @@
 		<string>DMSerifDisplay-Regular.ttf</string>
 		<string>DMSerifDisplay-Italic.ttf</string>
 	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>fr</string>
+	</array>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>fr</string>
 </dict>
 </plist>
