@@ -6,7 +6,7 @@ struct PlayersView: View {
     @FocusState private var isTextFieldFocused: Bool
 
     private var canStart: Bool {
-        gameState.players.count >= 3
+        gameState.players.count >= 2
     }
 
     var body: some View {
