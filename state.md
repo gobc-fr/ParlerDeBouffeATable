@@ -224,3 +224,27 @@
 - `LiveAnswerView` — Refonte : boucle cibles + tour du devineur à la fin, écrans pass-phone
 
 ### Build vérifié : BUILD SUCCEEDED
+
+## v2.3 - In-App Purchase : questions premium (2026-03-06)
+
+### Nouvelle fonctionnalité : achat in-app
+- 150 questions gratuites, 981 questions après achat (2 euros)
+- StoreKit 2 (non-consumable) avec product ID `premium_questions`
+- Restauration des achats supportée
+- Transaction listener pour gérer les achats en arrière-plan
+
+### Fichier créé
+- `Models/StoreManager.swift` — @MainActor ObservableObject, gère le produit StoreKit, l'achat, la restauration et la vérification des entitlements
+
+### Fichiers modifiés
+- `Models/Question.swift` — Ajout `freeCount = 150` et `free` computed property
+- `Models/GameState.swift` — @MainActor, référence `storeManager`, `availableQuestions` computed (free ou all selon unlock)
+- `ParlerDeBouffeATableApp.swift` — Injection `StoreManager` comme EnvironmentObject
+- `Views/HomeView.swift` — Section unlock : compteur questions, bouton achat Chartier-style, bouton restauration
+- `project.pbxproj` — Ajout StoreManager.swift au projet
+
+### Note pour la mise en production
+- Créer le produit `premium_questions` dans App Store Connect (Non-Consumable, 2,00 EUR)
+- Ajouter un fichier StoreKit Configuration dans Xcode pour tester en sandbox
+
+### Build vérifié : BUILD SUCCEEDED

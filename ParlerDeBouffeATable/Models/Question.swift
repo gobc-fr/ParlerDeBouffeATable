@@ -17,6 +17,9 @@ struct Question {
 
     var hasOptions: Bool { options != nil && !(options!.isEmpty) }
 
+    static let freeCount = 150
+    static var free: [Question] { Array(all.prefix(freeCount)) }
+
     static let all: [Question] = [
         Question(template: "Selon [DEVINEUR], quel est le plat préféré de [CIBLE] ? 🍽️"),
         Question(template: "Selon [DEVINEUR], [CIBLE] préfère les frites maison ou les frites McDo ? 🍟", options: ["Frites maison", "Frites McDo"]),

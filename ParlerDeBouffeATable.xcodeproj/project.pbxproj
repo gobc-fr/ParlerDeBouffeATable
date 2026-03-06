@@ -25,6 +25,7 @@
 		C1F0A00100020004 /* DMSerifDisplay-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */; };
 		D55A36941755CFE94F6DD107 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7F6E1631830187FBFEFBB1C /* Theme.swift */; };
 		ED76CE512A18A2F4710598E0 /* LiveAnswerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3434F1BFAD68CE96BC1EB8C8 /* LiveAnswerView.swift */; };
+		F1A2B3C400020001 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C400010001 /* StoreManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -48,6 +49,7 @@
 		C1F0A00100010003 /* DMSerifDisplay-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSerifDisplay-Regular.ttf"; sourceTree = "<group>"; };
 		C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSerifDisplay-Italic.ttf"; sourceTree = "<group>"; };
 		C1F0A00100010005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F1A2B3C400010001 /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,6 +102,7 @@
 			children = (
 				A1B2C3D400010003 /* GameState.swift */,
 				A1B2C3D400010004 /* Question.swift */,
+				F1A2B3C400010001 /* StoreManager.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -213,6 +216,7 @@
 				0713B4EA5D63B2AF79128B78 /* CustomQuestionView.swift in Sources */,
 				ED76CE512A18A2F4710598E0 /* LiveAnswerView.swift in Sources */,
 				D55A36941755CFE94F6DD107 /* Theme.swift in Sources */,
+				F1A2B3C400020001 /* StoreManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

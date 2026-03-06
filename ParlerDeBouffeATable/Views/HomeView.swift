@@ -2,6 +2,7 @@ import SwiftUI
 
 struct HomeView: View {
     @EnvironmentObject var gameState: GameState
+    @EnvironmentObject var storeManager: StoreManager
 
     private let sampleQuestions = [
         "Quel plat te fait voyager sans quitter ta chaise ?",
@@ -66,6 +67,11 @@ struct HomeView: View {
                         .padding(.horizontal, 40)
                         .padding(.vertical, 24)
 
+                    // Question count & unlock
+                    questionCountSection
+                        .padding(.horizontal, 32)
+                        .padding(.bottom, 20)
+
                     Spacer()
 
                     // CTA
@@ -79,6 +85,47 @@ struct HomeView: View {
         }
         .onAppear {
             displayedQuestion = sampleQuestions.randomElement() ?? sampleQuestions[0]
+        }
+    }
+
+    private var questionCountSection: some View {
+        VStack(spacing: 12) {
+            if storeManager.isUnlocked {
+                Text("\(Question.all.count) QUESTIONS DEBLOQUEES")
+                    .font(Chartier.titleFont(size: 12))
+                    .tracking(2)
+                    .foregroundColor(.fadedInk)
+            } else {
+                Text("\(Question.freeCount) QUESTIONS GRATUITES")
+                    .font(Chartier.titleFont(size: 12))
+                    .tracking(2)
+                    .foregroundColor(.fadedInk)
+
+                Button {
+                    Task { await storeManager.purchase() }
+                } label: {
+                    HStack(spacing: 8) {
+                        Text("DEBLOQUER \(Question.all.count) QUESTIONS")
+                            .font(Chartier.titleFont(size: 13))
+                            .tracking(1)
+                        Text(storeManager.product?.displayPrice ?? "2,00 €")
+                            .font(Chartier.boldFont(size: 15))
+                    }
+                    .foregroundColor(.wineRed)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 14)
+                    .overlay(
+                        Rectangle()
+                            .stroke(Color.wineRed, lineWidth: 1.5)
+                    )
+                }
+                .disabled(storeManager.isPurchasing)
+                .opacity(storeManager.isPurchasing ? 0.5 : 1)
+
+                GhostButton(title: "Restaurer les achats") {
+                    Task { await storeManager.restorePurchases() }
+                }
+            }
         }
     }
 }

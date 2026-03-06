@@ -11,6 +11,7 @@ enum GamePhase: Equatable {
     case liveAnswer
 }
 
+@MainActor
 class GameState: ObservableObject {
     @Published var phase: GamePhase = .home
     @Published var players: [String] = []
@@ -21,6 +22,8 @@ class GameState: ObservableObject {
     @Published var guessAnswer: String = ""
     @Published var isCustomFlow: Bool = false
     @Published var currentCibleIndex: Int = 0
+
+    var storeManager: StoreManager?
 
     var currentCible: String {
         guard currentCibleIndex < cibles.count else { return "" }
@@ -47,6 +50,10 @@ class GameState: ObservableObject {
         currentQuestion.options ?? []
     }
 
+    private var availableQuestions: [Question] {
+        (storeManager?.isUnlocked ?? false) ? Question.all : Question.free
+    }
+
     private var usedQuestionIndices: Set<Int> = []
 
     func startNewRound() {
@@ -57,15 +64,16 @@ class GameState: ObservableObject {
         let numCibles = Int.random(in: 1...maxCibles)
         cibles = Array(shuffled[1..<(1 + numCibles)])
 
-        if usedQuestionIndices.count >= Question.all.count {
+        let questions = availableQuestions
+        if usedQuestionIndices.count >= questions.count {
             usedQuestionIndices.removeAll()
         }
         var index: Int
         repeat {
-            index = Int.random(in: 0..<Question.all.count)
+            index = Int.random(in: 0..<questions.count)
         } while usedQuestionIndices.contains(index)
         usedQuestionIndices.insert(index)
-        currentQuestion = Question.all[index]
+        currentQuestion = questions[index]
 
         secretAnswers = [:]
         guessAnswer = ""
