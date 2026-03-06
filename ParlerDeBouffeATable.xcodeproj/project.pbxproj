@@ -1,0 +1,425 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0713B4EA5D63B2AF79128B78 /* CustomQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B053DE69A03E5B4DA883BD /* CustomQuestionView.swift */; };
+		A1B2C3D400020001 /* ParlerDeBouffeATableApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010001 /* ParlerDeBouffeATableApp.swift */; };
+		A1B2C3D400020002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010002 /* ContentView.swift */; };
+		A1B2C3D400020003 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010003 /* GameState.swift */; };
+		A1B2C3D400020004 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010004 /* Question.swift */; };
+		A1B2C3D400020005 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010005 /* HomeView.swift */; };
+		A1B2C3D400020006 /* PlayersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010006 /* PlayersView.swift */; };
+		A1B2C3D400020007 /* QuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010007 /* QuestionView.swift */; };
+		A1B2C3D400020008 /* SecretAnswerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010008 /* SecretAnswerView.swift */; };
+		A1B2C3D400020009 /* GuessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010009 /* GuessView.swift */; };
+		A1B2C3D40002000A /* RevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40001000A /* RevealView.swift */; };
+		A1B2C3D40002000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40001000B /* Assets.xcassets */; };
+		C1F0A00100020001 /* PlayfairDisplay-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010001 /* PlayfairDisplay-Variable.ttf */; };
+		C1F0A00100020002 /* PlayfairDisplay-Italic-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010002 /* PlayfairDisplay-Italic-Variable.ttf */; };
+		C1F0A00100020003 /* DMSerifDisplay-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010003 /* DMSerifDisplay-Regular.ttf */; };
+		C1F0A00100020004 /* DMSerifDisplay-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */; };
+		D55A36941755CFE94F6DD107 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7F6E1631830187FBFEFBB1C /* Theme.swift */; };
+		ED76CE512A18A2F4710598E0 /* LiveAnswerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3434F1BFAD68CE96BC1EB8C8 /* LiveAnswerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3434F1BFAD68CE96BC1EB8C8 /* LiveAnswerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LiveAnswerView.swift; sourceTree = "<group>"; };
+		A1B2C3D400010001 /* ParlerDeBouffeATableApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParlerDeBouffeATableApp.swift; sourceTree = "<group>"; };
+		A1B2C3D400010002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1B2C3D400010003 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		A1B2C3D400010004 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		A1B2C3D400010005 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A1B2C3D400010006 /* PlayersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayersView.swift; sourceTree = "<group>"; };
+		A1B2C3D400010007 /* QuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionView.swift; sourceTree = "<group>"; };
+		A1B2C3D400010008 /* SecretAnswerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretAnswerView.swift; sourceTree = "<group>"; };
+		A1B2C3D400010009 /* GuessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessView.swift; sourceTree = "<group>"; };
+		A1B2C3D40001000A /* RevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevealView.swift; sourceTree = "<group>"; };
+		A1B2C3D40001000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D40001000C /* ParlerDeBouffeATable.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ParlerDeBouffeATable.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7F6E1631830187FBFEFBB1C /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B9B053DE69A03E5B4DA883BD /* CustomQuestionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomQuestionView.swift; sourceTree = "<group>"; };
+		C1F0A00100010001 /* PlayfairDisplay-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PlayfairDisplay-Variable.ttf"; sourceTree = "<group>"; };
+		C1F0A00100010002 /* PlayfairDisplay-Italic-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PlayfairDisplay-Italic-Variable.ttf"; sourceTree = "<group>"; };
+		C1F0A00100010003 /* DMSerifDisplay-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSerifDisplay-Regular.ttf"; sourceTree = "<group>"; };
+		C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSerifDisplay-Italic.ttf"; sourceTree = "<group>"; };
+		C1F0A00100010005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D400040002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D400030001 = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D400030002 /* ParlerDeBouffeATable */,
+				A1B2C3D400030005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D400030002 /* ParlerDeBouffeATable */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D400010001 /* ParlerDeBouffeATableApp.swift */,
+				A1B2C3D400010002 /* ContentView.swift */,
+				A1B2C3D400030003 /* Models */,
+				A1B2C3D400030004 /* Views */,
+				C1F0A00100030001 /* Fonts */,
+				A1B2C3D40001000B /* Assets.xcassets */,
+				A7F6E1631830187FBFEFBB1C /* Theme.swift */,
+				C1F0A00100010005 /* Info.plist */,
+			);
+			path = ParlerDeBouffeATable;
+			sourceTree = "<group>";
+		};
+		C1F0A00100030001 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				C1F0A00100010001 /* PlayfairDisplay-Variable.ttf */,
+				C1F0A00100010002 /* PlayfairDisplay-Italic-Variable.ttf */,
+				C1F0A00100010003 /* DMSerifDisplay-Regular.ttf */,
+				C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		A1B2C3D400030003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D400010003 /* GameState.swift */,
+				A1B2C3D400010004 /* Question.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1B2C3D400030004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D400010005 /* HomeView.swift */,
+				A1B2C3D400010006 /* PlayersView.swift */,
+				A1B2C3D400010007 /* QuestionView.swift */,
+				A1B2C3D400010008 /* SecretAnswerView.swift */,
+				A1B2C3D400010009 /* GuessView.swift */,
+				A1B2C3D40001000A /* RevealView.swift */,
+				B9B053DE69A03E5B4DA883BD /* CustomQuestionView.swift */,
+				3434F1BFAD68CE96BC1EB8C8 /* LiveAnswerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A1B2C3D400030005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40001000C /* ParlerDeBouffeATable.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3D400050001 /* ParlerDeBouffeATable */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D400060006 /* Build configuration list for PBXNativeTarget "ParlerDeBouffeATable" */;
+			buildPhases = (
+				A1B2C3D400040001 /* Sources */,
+				A1B2C3D400040002 /* Frameworks */,
+				A1B2C3D400040003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParlerDeBouffeATable;
+			productName = ParlerDeBouffeATable;
+			productReference = A1B2C3D40001000C /* ParlerDeBouffeATable.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3D400070001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1B2C3D400050001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3D400060003 /* Build configuration list for PBXProject "ParlerDeBouffeATable" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				Base,
+			);
+			mainGroup = A1B2C3D400030001;
+			productRefGroup = A1B2C3D400030005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D400050001 /* ParlerDeBouffeATable */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D400040003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D40002000B /* Assets.xcassets in Resources */,
+				C1F0A00100020001 /* PlayfairDisplay-Variable.ttf in Resources */,
+				C1F0A00100020002 /* PlayfairDisplay-Italic-Variable.ttf in Resources */,
+				C1F0A00100020003 /* DMSerifDisplay-Regular.ttf in Resources */,
+				C1F0A00100020004 /* DMSerifDisplay-Italic.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D400040001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D400020001 /* ParlerDeBouffeATableApp.swift in Sources */,
+				A1B2C3D400020002 /* ContentView.swift in Sources */,
+				A1B2C3D400020003 /* GameState.swift in Sources */,
+				A1B2C3D400020004 /* Question.swift in Sources */,
+				A1B2C3D400020005 /* HomeView.swift in Sources */,
+				A1B2C3D400020006 /* PlayersView.swift in Sources */,
+				A1B2C3D400020007 /* QuestionView.swift in Sources */,
+				A1B2C3D400020008 /* SecretAnswerView.swift in Sources */,
+				A1B2C3D400020009 /* GuessView.swift in Sources */,
+				A1B2C3D40002000A /* RevealView.swift in Sources */,
+				0713B4EA5D63B2AF79128B78 /* CustomQuestionView.swift in Sources */,
+				ED76CE512A18A2F4710598E0 /* LiveAnswerView.swift in Sources */,
+				D55A36941755CFE94F6DD107 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1B2C3D400060001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1B2C3D400060002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1B2C3D400060004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 87CH5528QB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ParlerDeBouffeATable/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Parler de Bouffe à Table !";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.parler-de-bouffe-a-table";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1B2C3D400060005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 87CH5528QB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ParlerDeBouffeATable/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Parler de Bouffe à Table !";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.parler-de-bouffe-a-table";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B2C3D400060003 /* Build configuration list for PBXProject "ParlerDeBouffeATable" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D400060001 /* Debug */,
+				A1B2C3D400060002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D400060006 /* Build configuration list for PBXNativeTarget "ParlerDeBouffeATable" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D400060004 /* Debug */,
+				A1B2C3D400060005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3D400070001 /* Project object */;
+}
