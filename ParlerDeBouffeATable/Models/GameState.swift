@@ -57,7 +57,11 @@ class GameState: ObservableObject {
     private var usedQuestionIndices: Set<Int> = []
 
     func startNewRound() {
-        let shuffled = players.shuffled()
+        let previousDevineur = devineur
+        var shuffled = players.shuffled()
+        if shuffled.count >= 2 && shuffled[0] == previousDevineur {
+            shuffled.swapAt(0, 1)
+        }
         devineur = shuffled[0]
 
         let maxCibles = shuffled.count - 1
