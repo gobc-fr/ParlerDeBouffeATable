@@ -9,15 +9,15 @@ struct Question {
         self.options = options
     }
 
-    func formatted(devineur: String, cible: String) -> String {
+    func formatted(devineurs: String, cible: String) -> String {
         template
-            .replacingOccurrences(of: "[DEVINEUR]", with: devineur)
+            .replacingOccurrences(of: "[DEVINEUR]", with: devineurs)
             .replacingOccurrences(of: "[CIBLE]", with: cible)
     }
 
     var hasOptions: Bool { options != nil && !(options!.isEmpty) }
 
-    static let freeCount = 150
+    static let freeCount = 300
     static var free: [Question] { Array(all.prefix(freeCount)) }
 
     static let all: [Question] = [
@@ -1000,6 +1000,200 @@ struct Question {
         Question(template: "Selon [DEVINEUR], quel emoji food représente le mieux [CIBLE] ? 😋"),
         Question(template: "Selon [DEVINEUR], si [CIBLE] pouvait manger les couleurs, quelle couleur aurait le meilleur goût ? 🌈"),
         Question(template: "Selon [DEVINEUR], [CIBLE] arriverait-il/elle à cuisiner un repas correct en étant complètement bourré(e) ? 🍺"),
-        Question(template: "Selon [DEVINEUR], si [CIBLE] devait créer un cocktail à son image, quels ingrédients mettrait-il/elle ? 🍹")
+        Question(template: "Selon [DEVINEUR], si [CIBLE] devait créer un cocktail à son image, quels ingrédients mettrait-il/elle ? 🍹"),
+
+        // ── Batch 2 — 150 nouvelles questions ──────────────────────────
+
+        // — Cuisine régionale française —
+        Question(template: "Selon [DEVINEUR], quelle spécialité bretonne [CIBLE] mangerait-il/elle sans hésiter ? 🦪"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère la choucroute alsacienne ou la tartiflette savoyarde ? 🧀", options: ["Choucroute", "Tartiflette"]),
+        Question(template: "Selon [DEVINEUR], quel plat du Sud-Ouest [CIBLE] commanderait-il/elle au restaurant ? 🦆"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] sait-il/elle faire une vraie quiche lorraine ? 🥧"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère le cassoulet ou le pot-au-feu ? 🫕", options: ["Cassoulet", "Pot-au-feu"]),
+        Question(template: "Selon [DEVINEUR], quelle région française a la meilleure gastronomie selon [CIBLE] ? 🗺️"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé une vraie bouillabaisse à Marseille ? 🐟"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère les rillettes ou le pâté de campagne ? 🥖", options: ["Rillettes", "Pâté de campagne"]),
+        Question(template: "Selon [DEVINEUR], quel fromage AOP [CIBLE] défendrait-il/elle jusqu'à la mort ? 🧀"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà goûté la socca niçoise ? 🫓"),
+
+        // — Habitudes alimentaires et personnalité —
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à finir le plat des autres ? 🍽️"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mange-t-il/elle plus vite ou plus lentement que la moyenne ? ⏱️"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère manger seul(e) ou toujours en compagnie ? 👥", options: ["Seul(e)", "En compagnie"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à tester des recettes TikTok ? 📱"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pourrait-il/elle survivre une semaine sans viande ? 🥬"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé directement dans la casserole par flemme ? 🫕"),
+        Question(template: "Selon [DEVINEUR], combien de temps [CIBLE] met-il/elle pour choisir sur un menu au resto ? ⏳"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à commander la même chose à chaque visite au resto ? 🔁"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mange-t-il/elle debout devant le frigo à 2h du matin ? 🌙"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère cuisiner ou faire la vaisselle ? 🧽", options: ["Cuisiner", "Faire la vaisselle"]),
+
+        // — Plaisirs coupables & junk food —
+        Question(template: "Selon [DEVINEUR], quelle est la pire combinaison sucrée-salée que [CIBLE] adore en secret ? 🤫"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé un pot de glace entier en une soirée ? 🍨"),
+        Question(template: "Selon [DEVINEUR], quel fast-food [CIBLE] commande-t-il/elle quand personne ne regarde ? 🍔"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère les chips nature ou les chips aromatisées ? 🥔", options: ["Nature", "Aromatisées"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà englouti un paquet de gâteaux entier devant la télé ? 📺"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] trempe-t-il/elle ses frites dans le McFlurry ? 🍟"),
+        Question(template: "Selon [DEVINEUR], quelle est la friandise d'enfance que [CIBLE] achète encore ? 🍬"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà commandé deux desserts pour lui/elle tout(e) seul(e) ? 🍰"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère le Nutella à la cuillère ou sur du pain ? 🥄", options: ["À la cuillère", "Sur du pain"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle un tiroir secret rempli de snacks ? 🗄️"),
+
+        // — Souvenirs d'enfance —
+        Question(template: "Selon [DEVINEUR], quel plat de la cantine [CIBLE] adorait-il/elle secrètement ? 🏫"),
+        Question(template: "Selon [DEVINEUR], quel gâteau sa mère ou son père faisait-il/elle le mieux selon [CIBLE] ? 👩‍🍳"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mangeait-il/elle la croûte du pain quand il/elle était petit(e) ? 🍞"),
+        Question(template: "Selon [DEVINEUR], quel bonbon de la récré [CIBLE] échangeait-il/elle ? 🍭"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] cachait-il/elle des légumes sous la purée étant enfant ? 🥔"),
+        Question(template: "Selon [DEVINEUR], quel aliment [CIBLE] refusait-il/elle de manger enfant mais adore maintenant ? 🔄"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préférait-il/elle les Dinosaurus ou les BN quand il/elle était petit(e) ? 🦕", options: ["Dinosaurus", "BN"]),
+        Question(template: "Selon [DEVINEUR], quel était le repas du dimanche midi chez [CIBLE] quand il/elle était enfant ? 🍗"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle un plat qui lui rappelle ses grands-parents ? 👴"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mangeait-il/elle les Vache Qui Rit en triangle ou en tartine ? 🐮"),
+
+        // — Défis et expériences extrêmes —
+        Question(template: "Selon [DEVINEUR], [CIBLE] tiendrait-il/elle un concours de mangeur de hot-dogs ? 🌭"),
+        Question(template: "Selon [DEVINEUR], combien d'huîtres [CIBLE] peut-il/elle manger d'affilée ? 🦪"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] accepterait-il/elle de ne manger que du riz pendant un mois pour 5000€ ? 🍚"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] survivrait-il/elle à une semaine de jeûne intermittent ? ⏰"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] oserait-il/elle manger un repas préparé par une IA sans voir la recette ? 🤖"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] participerait-il/elle à un concours de cuisine en direct devant 500 personnes ? 🎤"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mangerait-il/elle dans un resto complètement dans le noir ? 🌑"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pourrait-il/elle manger le même repas pendant 30 jours d'affilée ? Et lequel ? 📆"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] tiendrait-il/elle un régime sans sucre pendant une semaine ? 🚫"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] accepterait-il/elle de goûter un plat les yeux bandés sans savoir ce que c'est ? 🙈"),
+
+        // — Opinions piquantes —
+        Question(template: "Selon [DEVINEUR], [CIBLE] pense-t-il/elle que la cuisine de ses parents est meilleure que celle des restos ? 👨‍👩‍👧"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] trouve-t-il/elle que les Français sont arrogants sur la bouffe ? 🇫🇷"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à critiquer la cuisson du steak des autres ? 🥩"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pense-t-il/elle que le meal prep c'est déprimant ou malin ? 📦", options: ["Déprimant", "Malin"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mettrait-il/elle de la mayo dans un sandwich au fromage ? 🧀"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pense-t-il/elle que le brunch est un repas de bourgeois ? 🥂"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] trouve-t-il/elle que les food trucks sont meilleurs que les vrais restos ? 🚚"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pense-t-il/elle que le barbecue c'est un truc de mec ? 🔥"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] trouve-t-il/elle scandaleux qu'un café coûte plus de 5€ ? ☕"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pense-t-il/elle que la nouvelle cuisine avec des micro-portions c'est de l'arnaque ? 🔬"),
+
+        // — Cuisine et couple/amitié —
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà rompu avec quelqu'un à cause de ses goûts alimentaires ? 💔"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pourrait-il/elle vivre avec quelqu'un qui ne mange pas de fromage ? 🧀"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] partage-t-il/elle son dessert avec son/sa partenaire ? 🍰", options: ["Oui, toujours", "Jamais"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà cuisiné pour séduire quelqu'un ? 💘"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] se disputerait-il/elle pour le dernier morceau de pizza ? 🍕"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà jugé quelqu'un sur sa façon de manger ? 👀"),
+        Question(template: "Selon [DEVINEUR], quel plat [CIBLE] cuisinerait-il/elle pour un premier rendez-vous ? 💕"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] pourrait-il/elle sortir avec quelqu'un qui met du ketchup sur tout ? 🍅"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà volé de la bouffe dans le frigo d'un(e) coloc ? 🥷"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à offrir un livre de cuisine en cadeau ? 📖"),
+
+        // — Boissons —
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère le pastis ou le spritz en apéro ? 🍹", options: ["Pastis", "Spritz"]),
+        Question(template: "Selon [DEVINEUR], quelle est la boisson que [CIBLE] commande systématiquement en terrasse ? ☀️"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] boit-il/elle de l'eau plate ou de l'eau gazeuse au resto ? 💧", options: ["Eau plate", "Eau gazeuse"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà fait semblant d'aimer un vin pour impressionner quelqu'un ? 🍷"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] sait-il/elle vraiment faire la différence entre un vin à 5€ et un vin à 50€ ? 🤔"),
+        Question(template: "Selon [DEVINEUR], quel est le pire alcool que [CIBLE] ait jamais bu ? 🤢"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère un bon thé ou un bon chocolat chaud en hiver ? ☕", options: ["Thé", "Chocolat chaud"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] met-il/elle des glaçons dans son vin quand il fait chaud ? 🧊"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle une opinion forte sur le café en capsules ? ☕"),
+        Question(template: "Selon [DEVINEUR], quelle boisson [CIBLE] emporterait-il/elle sur une île déserte ? 🏝️"),
+
+        // — Cuisine du monde approfondie —
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère les nems ou les rouleaux de printemps ? 🥟", options: ["Nems", "Rouleaux de printemps"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé un vrai ramen dans un resto japonais authentique ? 🍜"),
+        Question(template: "Selon [DEVINEUR], quel plat libanais [CIBLE] pourrait-il/elle manger tous les jours ? 🧆"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère le riz cantonais ou le riz pilaf ? 🍚", options: ["Riz cantonais", "Riz pilaf"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé un vrai fish and chips à Londres ? 🐟"),
+        Question(template: "Selon [DEVINEUR], quel plat grec [CIBLE] commanderait-il/elle en premier ? 🇬🇷"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère le banh mi ou le kebab pour un sandwich ? 🥖", options: ["Banh mi", "Kebab"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] aime-t-il/elle la cuisine péruvienne ? 🇵🇪"),
+        Question(template: "Selon [DEVINEUR], quel curry [CIBLE] commanderait-il/elle dans un resto indien ? 🍛"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé du bœuf wagyu ? 🥩"),
+
+        // — En cuisine —
+        Question(template: "Selon [DEVINEUR], quel est le plus gros désastre culinaire que [CIBLE] ait jamais fait ? 💥"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] suit-il/elle une recette à la lettre ou improvise-t-il/elle ? 📋", options: ["À la lettre", "Improvise"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] range-t-il/elle sa cuisine au fur et à mesure ou tout à la fin ? 🧹", options: ["Au fur et à mesure", "Tout à la fin"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mis le feu à quelque chose en cuisinant ? 🔥"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à goûter la pâte crue des gâteaux ? 🥣"),
+        Question(template: "Selon [DEVINEUR], quel ustensile de cuisine [CIBLE] utilise-t-il/elle le plus ? 🔪"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] cuisine-t-il/elle en musique ou en silence ? 🎵", options: ["En musique", "En silence"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà raté un plat pour des invités et commandé en urgence ? 📱"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] possède-t-il/elle un robot de cuisine qu'il/elle n'utilise jamais ? 🤖"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à surveiller le four ou à l'oublier ? ⏲️"),
+
+        // — Questions décalées et drôles —
+        Question(template: "Selon [DEVINEUR], si [CIBLE] était un condiment, lequel serait-il/elle ? 🫙"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] accepterait-il/elle de manger uniquement de la nourriture beige pendant une semaine ? 🥖"),
+        Question(template: "Selon [DEVINEUR], quel personnage de dessin animé cuisinerait le mieux pour [CIBLE] ? 🎬"),
+        Question(template: "Selon [DEVINEUR], si [CIBLE] ouvrait un food truck, comment s'appellerait-il ? 🚚"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préférerait-il/elle ne plus jamais manger sucré ou ne plus jamais manger salé ? 😱", options: ["Plus de sucré", "Plus de salé"]),
+        Question(template: "Selon [DEVINEUR], quel animal [CIBLE] refuserait absolument de manger même en situation de survie ? 🐾"),
+        Question(template: "Selon [DEVINEUR], si [CIBLE] était un chef célèbre, qui serait-il/elle ? 👨‍🍳"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mangerait-il/elle de la glace en plein hiver par -10°C ? 🥶"),
+        Question(template: "Selon [DEVINEUR], quelle émission de cuisine [CIBLE] regarderait-il/elle en boucle ? 📺"),
+        Question(template: "Selon [DEVINEUR], si la nourriture de [CIBLE] avait un slogan, ce serait quoi ? 💬"),
+
+        // — Terroir et marché —
+        Question(template: "Selon [DEVINEUR], [CIBLE] va-t-il/elle au marché ou fait-il/elle tout au supermarché ? 🛒", options: ["Marché", "Supermarché"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] lit-il/elle les étiquettes des produits au supermarché ? 🏷️"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] achète-t-il/elle des produits locaux et de saison ? 🌱"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà cueilli ses propres fruits ou légumes ? 🍎"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle un potager ou rêve-t-il/elle d'en avoir un ? 🌿"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère acheter son pain en boulangerie ou au supermarché ? 🥖", options: ["Boulangerie", "Supermarché"]),
+        Question(template: "Selon [DEVINEUR], quel est l'ingrédient que [CIBLE] a toujours dans son frigo ? 🧊"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] jette-t-il/elle beaucoup de nourriture ou est-il/elle anti-gaspi ? ♻️"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà fait ses courses en ayant très faim et regretté ses achats ? 😅"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] fait-il/elle une liste de courses ou y va-t-il/elle au feeling ? 📝", options: ["Liste", "Au feeling"]),
+
+        // — Fêtes et traditions —
+        Question(template: "Selon [DEVINEUR], quel est le plat préféré de [CIBLE] pour le réveillon de Noël ? 🎄"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère la bûche au chocolat ou la bûche aux fruits ? 🎅", options: ["Chocolat", "Fruits"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] mange-t-il/elle la galette des rois pour le plaisir ou juste pour la fève ? 👑"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà organisé un barbecue qui a complètement foiré ? 🔥"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère les crêpes de la Chandeleur ou les gaufres de la fête foraine ? 🎡", options: ["Crêpes", "Gaufres"]),
+        Question(template: "Selon [DEVINEUR], quel est le plat que [CIBLE] ramène toujours en soirée ? 🎉"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre foie gras ou saumon fumé à Noël ? 🎁", options: ["Foie gras", "Saumon fumé"]),
+        Question(template: "Selon [DEVINEUR], quel est l'apéro idéal de [CIBLE] pour un samedi soir entre potes ? 🍻"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé des huîtres au réveillon même en les détestant ? 🦪"),
+        Question(template: "Selon [DEVINEUR], quel plat [CIBLE] préparerait-il/elle pour Thanksgiving si c'était une tradition française ? 🦃"),
+
+        // — Dilemmes gourmands —
+        Question(template: "Selon [DEVINEUR], [CIBLE] choisirait-il/elle la raclette ou la fondue pour son dernier repas ? 🫕", options: ["Raclette", "Fondue"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère le croissant ou le pain au chocolat ? 🥐", options: ["Croissant", "Pain au chocolat"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère les moules-frites ou le steak-frites ? 🍽️", options: ["Moules-frites", "Steak-frites"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] choisirait-il/elle un plateau de fromages ou un plateau de charcuterie ? 🧀", options: ["Fromages", "Charcuterie"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère un bon pain de campagne ou une baguette tradition ? 🥖", options: ["Pain de campagne", "Baguette tradition"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère le tiramisu ou le fondant au chocolat ? 🍫", options: ["Tiramisu", "Fondant au chocolat"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère une bonne soupe ou une bonne salade ? 🥗", options: ["Soupe", "Salade"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère un apéro dînatoire ou un vrai repas à table ? 🍷", options: ["Apéro dînatoire", "Repas à table"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] choisirait-il/elle le macaron ou l'éclair au chocolat ? 🍩", options: ["Macaron", "Éclair"]),
+        Question(template: "Selon [DEVINEUR], [CIBLE] préfère la tarte aux pommes ou la tarte au citron ? 🍋", options: ["Tarte aux pommes", "Tarte au citron"]),
+
+        // — Food culture et tendances —
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà fait la queue plus d'une heure pour un restaurant ? ⏳"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] regarde-t-il/elle les avis Google avant de choisir un resto ? ⭐"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà suivi un régime alimentaire à la mode ? 📉"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle abonné(e) à un compte food sur Instagram ? 📸"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle un avis sur le batch cooking ? 🥡"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà essayé de reproduire un plat vu sur les réseaux sociaux et complètement foiré ? 😬"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] est-il/elle du genre à photographier tous ses plats au resto ? 📷"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle un podcast ou une chaîne YouTube food préféré(e) ? 🎧"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] serait-il/elle prêt(e) à manger de la viande cultivée en laboratoire ? 🔬"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà utilisé ChatGPT pour trouver une recette ? 🤖"),
+
+        // — Questions provocantes et fun —
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà menti sur ses talents de cuisine pour impressionner ? 🤥"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] serait-il/elle capable de cuisiner un dîner de Saint-Valentin gastronomique ? 💝"),
+        Question(template: "Selon [DEVINEUR], quel est le plat que [CIBLE] prétend savoir faire mais rate à chaque fois ? 😅"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà piqué un bout de nourriture dans l'assiette d'un inconnu ? 😳"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà pleuré en épluchant des oignons et fait semblant que non ? 🧅"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle un aliment qu'il/elle mange bizarrement et que personne ne comprend ? 🤷"),
+        Question(template: "Selon [DEVINEUR], si [CIBLE] devait nourrir 20 personnes avec 10€, que ferait-il/elle ? 💶"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà mangé quelque chose tombé par terre en appliquant la règle des 5 secondes ? ⏱️"),
+        Question(template: "Selon [DEVINEUR], quelle est la chose la plus chère que [CIBLE] ait commandée au resto ? 💎"),
+        Question(template: "Selon [DEVINEUR], [CIBLE] a-t-il/elle déjà quitté un restaurant sans manger parce que la carte ne lui plaisait pas ? 🚪")
     ]
 }

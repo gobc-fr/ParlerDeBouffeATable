@@ -1,53 +1,38 @@
 import SwiftUI
 
 enum GamePhase: Equatable {
+    case splash
     case home
     case players
     case question
-    case secretAnswer
-    case guess
-    case reveal
+    case countdown
     case customQuestion
-    case liveAnswer
 }
 
 @MainActor
 class GameState: ObservableObject {
-    @Published var phase: GamePhase = .home
+    @Published var phase: GamePhase = .splash
     @Published var players: [String] = []
-    @Published var devineur: String = ""
-    @Published var cibles: [String] = []
+    @Published var cible: String = ""
+    @Published var devineurs: [String] = []
     @Published var currentQuestion: Question = Question.all[0]
-    @Published var secretAnswers: [String: String] = [:]
-    @Published var guessAnswer: String = ""
-    @Published var isCustomFlow: Bool = false
     @Published var currentCibleIndex: Int = 0
+    @Published var isCustomFlow: Bool = false
 
     var storeManager: StoreManager?
 
-    var currentCible: String {
-        guard currentCibleIndex < cibles.count else { return "" }
-        return cibles[currentCibleIndex]
-    }
+    /// Round-robin index to rotate the cible equally among players
+    private var turnIndex: Int = 0
 
-    var cible: String {
-        cibles.first ?? ""
-    }
-
-    var isLastCible: Bool {
-        currentCibleIndex >= cibles.count - 1
-    }
-
-    var isMultiCible: Bool {
-        cibles.count > 1
-    }
-
-    var currentQuestionHasOptions: Bool {
-        currentQuestion.hasOptions
-    }
-
-    var currentQuestionOptions: [String] {
-        currentQuestion.options ?? []
+    /// Formatted list of devineurs for question display (e.g. "Colin et Martin")
+    var devineursFormatted: String {
+        switch devineurs.count {
+        case 0: return ""
+        case 1: return devineurs[0]
+        default:
+            let allButLast = devineurs.dropLast().joined(separator: ", ")
+            return "\(allButLast) et \(devineurs.last!)"
+        }
     }
 
     private var availableQuestions: [Question] {
@@ -57,16 +42,12 @@ class GameState: ObservableObject {
     private var usedQuestionIndices: Set<Int> = []
 
     func startNewRound() {
-        let previousDevineur = devineur
-        var shuffled = players.shuffled()
-        if shuffled.count >= 2 && shuffled[0] == previousDevineur {
-            shuffled.swapAt(0, 1)
-        }
-        devineur = shuffled[0]
+        // Round-robin: each player becomes cible in order
+        cible = players[turnIndex % players.count]
+        turnIndex += 1
 
-        let maxCibles = shuffled.count - 1
-        let numCibles = Int.random(in: 1...maxCibles)
-        cibles = Array(shuffled[1..<(1 + numCibles)])
+        // Everyone else are devineurs
+        devineurs = players.filter { $0 != cible }.shuffled()
 
         let questions = availableQuestions
         if usedQuestionIndices.count >= questions.count {
@@ -79,15 +60,9 @@ class GameState: ObservableObject {
         usedQuestionIndices.insert(index)
         currentQuestion = questions[index]
 
-        secretAnswers = [:]
-        guessAnswer = ""
         isCustomFlow = false
         currentCibleIndex = 0
         phase = .question
-    }
-
-    func advanceToNextCible() {
-        currentCibleIndex += 1
     }
 
     func startCustomFlow() {
@@ -99,12 +74,10 @@ class GameState: ObservableObject {
     func resetGame() {
         phase = .home
         players = []
-        devineur = ""
-        cibles = []
-        secretAnswers = [:]
-        guessAnswer = ""
-        isCustomFlow = false
+        cible = ""
+        devineurs = []
         currentCibleIndex = 0
+        turnIndex = 0
         usedQuestionIndices.removeAll()
     }
 }

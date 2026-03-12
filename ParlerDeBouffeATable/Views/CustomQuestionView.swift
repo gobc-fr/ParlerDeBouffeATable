@@ -11,24 +11,24 @@ struct CustomQuestionView: View {
             Spacer()
 
             VStack(spacing: 16) {
-                Text(gameState.devineur.uppercased())
-                    .font(Chartier.titleFont(size: 22))
-                    .tracking(2)
-                    .foregroundColor(.wineRed)
-
-                Text("Pose ta question a voix haute a")
-                    .font(Chartier.bodyFont(size: 18))
-                    .foregroundColor(.fadedInk)
-                    .multilineTextAlignment(.center)
-
-                VStack(spacing: 6) {
-                    ForEach(gameState.cibles, id: \.self) { cible in
-                        Text(cible.uppercased())
+                VStack(spacing: 4) {
+                    ForEach(gameState.devineurs, id: \.self) { devineur in
+                        Text(devineur.uppercased())
                             .font(Chartier.titleFont(size: 22))
                             .tracking(2)
                             .foregroundColor(.wineRed)
                     }
                 }
+
+                Text("Posez votre question a voix haute a")
+                    .font(Chartier.bodyFont(size: 18))
+                    .foregroundColor(.fadedInk)
+                    .multilineTextAlignment(.center)
+
+                Text(gameState.cible.uppercased())
+                    .font(Chartier.titleFont(size: 22))
+                    .tracking(2)
+                    .foregroundColor(.wineRed)
             }
             .padding(.vertical, 32)
             .padding(.horizontal, 24)
@@ -38,7 +38,7 @@ struct CustomQuestionView: View {
             Spacer()
 
             StampButton(title: "TOUT LE MONDE EST PRET") {
-                gameState.phase = .liveAnswer
+                gameState.phase = .countdown
             }
             .padding(.horizontal, 32)
             .padding(.bottom, 40)

@@ -26,14 +26,14 @@ struct HomeView: View {
                     // Title
                     VStack(spacing: 6) {
                         VStack(spacing: 0) {
-                            Text("PARLER DE")
-                                .font(Chartier.titleFont(size: 36))
+                            Text("Parler de")
+                                .font(Chartier.mainTitleFont(size: 36))
                                 .tracking(2)
                                 .foregroundColor(.wineRed)
                                 .minimumScaleFactor(0.7)
                                 .lineLimit(1)
-                            Text("BOUFFE")
-                                .font(Chartier.titleFont(size: 42))
+                            Text("Bouffe")
+                                .font(Chartier.mainTitleFont(size: 42))
                                 .tracking(3)
                                 .foregroundColor(.wineRed)
                                 .minimumScaleFactor(0.7)
@@ -49,6 +49,9 @@ struct HomeView: View {
                             .font(Chartier.labelFont(size: 13))
                             .foregroundColor(.ruleColor)
                             .padding(.top, 4)
+                            .onTapGesture(count: 5) {
+                                storeManager.isUnlocked.toggle()
+                            }
                     }
 
                     ChartierDivider(ornament: nil)

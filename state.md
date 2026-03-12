@@ -248,3 +248,62 @@
 - Ajouter un fichier StoreKit Configuration dans Xcode pour tester en sandbox
 
 ### Build vérifié : BUILD SUCCEEDED
+
+## v3.0 - Réponses orales avec compte à rebours (2026-03-07)
+
+### Changement majeur de gameplay
+- Les joueurs ne tapent plus leurs réponses : tout se fait à voix haute
+- Nouveau flow : Question → Compte à rebours 3-2-1 → "PARLEZ !" → Question suivante
+- Plus de passage de téléphone entre les joueurs
+- Jeu beaucoup plus dynamique et convivial
+
+### Fichier créé
+- `Views/CountdownView.swift` — Écran "A VOS MARQUES" avec rappel question/rôles, compte à rebours animé (3→2→1→PARLEZ!), haptic feedback heavy, boutons suivant/fin
+
+### Fichiers supprimés
+- `Views/SecretAnswerView.swift` — Remplacé par CountdownView
+- `Views/GuessView.swift` — Remplacé par CountdownView
+- `Views/RevealView.swift` — Plus nécessaire (réponses orales)
+- `Views/LiveAnswerView.swift` — Remplacé par CountdownView
+
+### Fichiers modifiés
+- `Models/GameState.swift` — Phases simplifiées (home/players/question/countdown/customQuestion), suppression secretAnswers/guessAnswer/isCustomFlow et propriétés associées
+- `ContentView.swift` — Router mis à jour pour les nouvelles phases
+- `Views/QuestionView.swift` — Bouton "TOUT LE MONDE EST PRET" → phase .countdown
+- `Views/CustomQuestionView.swift` — Bouton redirige vers .countdown
+- `Theme.swift` — Ajout `Chartier.mainTitleFont()` utilisant la police Millie Bold
+- `Views/HomeView.swift` — Titre principal en police Millie Bold, capitalisation normale
+- `Info.plist` — Ajout Millie-Bold.otf dans UIAppFonts
+- `project.pbxproj` — Ajout Millie-Bold.otf + CountdownView.swift, suppression des 4 fichiers obsolètes
+
+### Police ajoutée
+- `Fonts/Millie-Bold.otf` — Police Millie Bold pour le titre principal
+
+### Build vérifié : BUILD SUCCEEDED
+
+## v3.1 - Tours équitables, format multi-devineurs & 300 questions gratuites (2026-03-08)
+
+### Rotation équitable des joueurs (cible)
+- Système round-robin : chaque joueur devient cible à tour de rôle (fini le random inégal)
+- `turnIndex` dans GameState pour tracker la rotation
+- Reset du turnIndex quand on relance une partie
+
+### Format multi-devineurs
+- Avant : 1 devineur + N cibles
+- Maintenant : 1 cible + tous les autres sont devineurs
+- Question affichée : "Selon Colin, Martin et Julie, quel est le plat préféré de Marty ?"
+- `devineursFormatted` : jointure naturelle avec "et" ("Colin et Martin", "Colin, Martin et Julie")
+- QuestionView, CountdownView, CustomQuestionView mis à jour
+
+### Questions gratuites doublées
+- `freeCount` passé de 150 à 300
+- 150 nouvelles questions ajoutées à la banque (total ~1131)
+
+### Fichiers modifiés
+- `Models/GameState.swift` — `devineur` → `devineurs: [String]`, `cibles` → `cible: String`, round-robin, `devineursFormatted`
+- `Models/Question.swift` — `formatted(devineurs:cible:)`, `freeCount = 300`
+- `Views/QuestionView.swift` — Liste de PlayerTag devineurs, question avec devineursFormatted
+- `Views/CountdownView.swift` — Texte "X et Y devinent", "Z répond"
+- `Views/CustomQuestionView.swift` — Liste devineurs, texte "Posez votre question"
+
+### Build vérifié : BUILD SUCCEEDED

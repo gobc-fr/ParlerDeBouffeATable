@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		0713B4EA5D63B2AF79128B78 /* CustomQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B053DE69A03E5B4DA883BD /* CustomQuestionView.swift */; };
+		D1C0A00100020001 /* CountdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C0A00100010001 /* CountdownView.swift */; };
+		D1C0A00100020002 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C0A00100010002 /* SplashView.swift */; };
 		A1B2C3D400020001 /* ParlerDeBouffeATableApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010001 /* ParlerDeBouffeATableApp.swift */; };
 		A1B2C3D400020002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010002 /* ContentView.swift */; };
 		A1B2C3D400020003 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010003 /* GameState.swift */; };
@@ -15,22 +17,20 @@
 		A1B2C3D400020005 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010005 /* HomeView.swift */; };
 		A1B2C3D400020006 /* PlayersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010006 /* PlayersView.swift */; };
 		A1B2C3D400020007 /* QuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010007 /* QuestionView.swift */; };
-		A1B2C3D400020008 /* SecretAnswerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010008 /* SecretAnswerView.swift */; };
-		A1B2C3D400020009 /* GuessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D400010009 /* GuessView.swift */; };
-		A1B2C3D40002000A /* RevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40001000A /* RevealView.swift */; };
 		A1B2C3D40002000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40001000B /* Assets.xcassets */; };
 		C1F0A00100020001 /* PlayfairDisplay-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010001 /* PlayfairDisplay-Variable.ttf */; };
 		C1F0A00100020002 /* PlayfairDisplay-Italic-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010002 /* PlayfairDisplay-Italic-Variable.ttf */; };
 		C1F0A00100020003 /* DMSerifDisplay-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010003 /* DMSerifDisplay-Regular.ttf */; };
 		C1F0A00100020004 /* DMSerifDisplay-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */; };
+		C1F0A00100020005 /* Millie-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = C1F0A00100010006 /* Millie-Bold.otf */; };
 		D55A36941755CFE94F6DD107 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7F6E1631830187FBFEFBB1C /* Theme.swift */; };
-		ED76CE512A18A2F4710598E0 /* LiveAnswerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3434F1BFAD68CE96BC1EB8C8 /* LiveAnswerView.swift */; };
 		F1A2B3C400020001 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C400010001 /* StoreManager.swift */; };
 		F1A2B3C400020002 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F1A2B3C400010002 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		3434F1BFAD68CE96BC1EB8C8 /* LiveAnswerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LiveAnswerView.swift; sourceTree = "<group>"; };
+		D1C0A00100010001 /* CountdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownView.swift; sourceTree = "<group>"; };
+		D1C0A00100010002 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 		A1B2C3D400010001 /* ParlerDeBouffeATableApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParlerDeBouffeATableApp.swift; sourceTree = "<group>"; };
 		A1B2C3D400010002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A1B2C3D400010003 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
@@ -38,9 +38,6 @@
 		A1B2C3D400010005 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		A1B2C3D400010006 /* PlayersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayersView.swift; sourceTree = "<group>"; };
 		A1B2C3D400010007 /* QuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionView.swift; sourceTree = "<group>"; };
-		A1B2C3D400010008 /* SecretAnswerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretAnswerView.swift; sourceTree = "<group>"; };
-		A1B2C3D400010009 /* GuessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessView.swift; sourceTree = "<group>"; };
-		A1B2C3D40001000A /* RevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevealView.swift; sourceTree = "<group>"; };
 		A1B2C3D40001000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A1B2C3D40001000C /* ParlerDeBouffeATable.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ParlerDeBouffeATable.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A7F6E1631830187FBFEFBB1C /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
@@ -49,6 +46,7 @@
 		C1F0A00100010002 /* PlayfairDisplay-Italic-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PlayfairDisplay-Italic-Variable.ttf"; sourceTree = "<group>"; };
 		C1F0A00100010003 /* DMSerifDisplay-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSerifDisplay-Regular.ttf"; sourceTree = "<group>"; };
 		C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSerifDisplay-Italic.ttf"; sourceTree = "<group>"; };
+		C1F0A00100010006 /* Millie-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Millie-Bold.otf"; sourceTree = "<group>"; };
 		C1F0A00100010005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F1A2B3C400010001 /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
 		F1A2B3C400010002 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -100,6 +98,7 @@
 				C1F0A00100010002 /* PlayfairDisplay-Italic-Variable.ttf */,
 				C1F0A00100010003 /* DMSerifDisplay-Regular.ttf */,
 				C1F0A00100010004 /* DMSerifDisplay-Italic.ttf */,
+				C1F0A00100010006 /* Millie-Bold.otf */,
 			);
 			path = Fonts;
 			sourceTree = "<group>";
@@ -117,14 +116,12 @@
 		A1B2C3D400030004 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				D1C0A00100010002 /* SplashView.swift */,
 				A1B2C3D400010005 /* HomeView.swift */,
 				A1B2C3D400010006 /* PlayersView.swift */,
 				A1B2C3D400010007 /* QuestionView.swift */,
-				A1B2C3D400010008 /* SecretAnswerView.swift */,
-				A1B2C3D400010009 /* GuessView.swift */,
-				A1B2C3D40001000A /* RevealView.swift */,
+				D1C0A00100010001 /* CountdownView.swift */,
 				B9B053DE69A03E5B4DA883BD /* CustomQuestionView.swift */,
-				3434F1BFAD68CE96BC1EB8C8 /* LiveAnswerView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -200,6 +197,7 @@
 				C1F0A00100020002 /* PlayfairDisplay-Italic-Variable.ttf in Resources */,
 				C1F0A00100020003 /* DMSerifDisplay-Regular.ttf in Resources */,
 				C1F0A00100020004 /* DMSerifDisplay-Italic.ttf in Resources */,
+				C1F0A00100020005 /* Millie-Bold.otf in Resources */,
 				F1A2B3C400020002 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -218,11 +216,9 @@
 				A1B2C3D400020005 /* HomeView.swift in Sources */,
 				A1B2C3D400020006 /* PlayersView.swift in Sources */,
 				A1B2C3D400020007 /* QuestionView.swift in Sources */,
-				A1B2C3D400020008 /* SecretAnswerView.swift in Sources */,
-				A1B2C3D400020009 /* GuessView.swift in Sources */,
-				A1B2C3D40002000A /* RevealView.swift in Sources */,
 				0713B4EA5D63B2AF79128B78 /* CustomQuestionView.swift in Sources */,
-				ED76CE512A18A2F4710598E0 /* LiveAnswerView.swift in Sources */,
+				D1C0A00100020001 /* CountdownView.swift in Sources */,
+				D1C0A00100020002 /* SplashView.swift in Sources */,
 				D55A36941755CFE94F6DD107 /* Theme.swift in Sources */,
 				F1A2B3C400020001 /* StoreManager.swift in Sources */,
 			);

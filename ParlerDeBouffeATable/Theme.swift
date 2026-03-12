@@ -15,6 +15,10 @@ extension Color {
 // MARK: - Typography
 
 struct Chartier {
+    static func mainTitleFont(size: CGFloat) -> Font {
+        .custom("Millie-Bold", size: size)
+    }
+
     static func titleFont(size: CGFloat) -> Font {
         .custom("PlayfairDisplayRoman-Black", size: size)
     }
@@ -105,6 +109,7 @@ struct StampButton: View {
                 .tracking(2)
                 .textCase(.uppercase)
                 .foregroundColor(.white)
+                .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 18)
                 .background(isEnabled ? Color.stampRed : Color.ruleColor)

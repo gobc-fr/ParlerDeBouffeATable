@@ -10,20 +10,16 @@ struct QuestionView: View {
 
             // Player roles
             VStack(spacing: 12) {
-                PlayerTag(name: "DEVINEUR  \(gameState.devineur)")
+                VStack(spacing: 6) {
+                    ForEach(gameState.devineurs, id: \.self) { devineur in
+                        PlayerTag(name: "DEVINEUR  \(devineur)")
+                    }
+                }
 
                 ChartierDivider()
                     .padding(.horizontal, 60)
 
-                if gameState.cibles.count == 1 {
-                    PlayerTag(name: "CIBLE  \(gameState.cible)")
-                } else {
-                    VStack(spacing: 6) {
-                        ForEach(gameState.cibles, id: \.self) { cible in
-                            PlayerTag(name: "CIBLE  \(cible)")
-                        }
-                    }
-                }
+                PlayerTag(name: "CIBLE  \(gameState.cible)")
             }
             .padding(.top, 24)
 
@@ -31,7 +27,7 @@ struct QuestionView: View {
 
             // Question text
             Text(gameState.currentQuestion.formatted(
-                devineur: gameState.devineur,
+                devineurs: gameState.devineursFormatted,
                 cible: gameState.cible
             ))
             .font(Chartier.bodyFont(size: 22))
@@ -45,8 +41,8 @@ struct QuestionView: View {
 
             // Actions
             VStack(spacing: 16) {
-                StampButton(title: "PASSER LE TELEPHONE") {
-                    gameState.phase = .secretAnswer
+                StampButton(title: "TOUT LE MONDE EST PRET") {
+                    gameState.phase = .countdown
                 }
 
                 GhostButton(title: "Je pose ma propre question") {

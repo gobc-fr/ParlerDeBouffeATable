@@ -9,6 +9,9 @@ struct ContentView: View {
                 .ignoresSafeArea()
 
             switch gameState.phase {
+            case .splash:
+                SplashView()
+                    .transition(.opacity)
             case .home:
                 HomeView()
                     .transition(.opacity)
@@ -18,20 +21,11 @@ struct ContentView: View {
             case .question:
                 QuestionView()
                     .transition(.opacity)
-            case .secretAnswer:
-                SecretAnswerView()
-                    .transition(.opacity)
-            case .guess:
-                GuessView()
+            case .countdown:
+                CountdownView()
                     .transition(.opacity)
             case .customQuestion:
                 CustomQuestionView()
-                    .transition(.opacity)
-            case .liveAnswer:
-                LiveAnswerView()
-                    .transition(.opacity)
-            case .reveal:
-                RevealView()
                     .transition(.opacity)
             }
         }
